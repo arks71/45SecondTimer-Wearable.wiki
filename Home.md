@@ -1,5 +1,7 @@
 # Welcome to the 45 Second Timer (Wearable) wiki!
 
+![Sample Images of the wearable micro:bit kits](https://github.com/arks71/45SecondTimer-Wearable/blob/master/20200318_192955.jpg)
+
 This project was designed for a bit of fun to solve the issue of refereeing at venues where a digital clock is not easily visible for the on-rink referees.
 
 The timer is started via the 'A' button, and reset also via the 'A' button, but if you need to stop it (i.e. during a break in play), you use the 'B' button to stop.
