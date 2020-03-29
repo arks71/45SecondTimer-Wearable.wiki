@@ -22,5 +22,5 @@ For the Serial output version I also used
 A link to the online code editor for the version with Serial output included is here
 https://makecode.microbit.org/_0VV60CEJrf9A
 
-Future enhancements could be to connect to my large digit version of the 45 second timer so that the timer can be controlled from the time-keepers desk rather than the referees.
+The serial output version can be physically connected to the large digit version of the 45 second timer so that a set of micro:bits can be used as remote controls (and worn by the referees/timekeepers).  You'll need 1 micro:bit per referee, 1 for the timekeepers desk (3rd/4th ref), and 1 connected to the large digit display. 
 
