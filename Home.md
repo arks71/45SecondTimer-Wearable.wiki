@@ -16,5 +16,11 @@ The alternative version shown uses a
 * Kitronik MI:power board for the BBC micro:bit ( https://www.kitronik.co.uk/5610-mipower-board-for-the-bbc-microbit.html )
 * Nylon Watch Bands with Acrylic Base Board for Power:bit and BBC micro:bit ( https://coolcomponents.co.uk/products/nylon-watch-bands-with-acrylic-base-board-for-power-bit-and-bbc-micro-bit?_pos=3&_sid=b002a0e44&_ss=r )
 
+For the Serial output version I also used 
+* Kitronik breakout board ( https://www.kitronik.co.uk/5601b-edge-connector-breakout-board-for-bbc-microbit-pre-built.html )  .   (This version is designed to be plugged into an Arduino controlling the large digit display via pin 0 to pin 2, pin 1 to pin 3, gnd to gnd )
+
+A link to the online code editor for the version with Serial output included is here
+https://makecode.microbit.org/_0VV60CEJrf9A
+
 Future enhancements could be to connect to my large digit version of the 45 second timer so that the timer can be controlled from the time-keepers desk rather than the referees.
 
